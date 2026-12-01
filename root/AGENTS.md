@@ -107,10 +107,7 @@ have an `AGENTS.md` file.)
   Pop!_OS configuration backup.
 
 - **[`kieranpotts/pre-commit-hooks`](./kieranpotts/pre-commit-hooks/default/AGENTS.md)** \
-  Reusable hook configs for the `pre-commit` framework.
-
-- **[`kieranpotts/rates`](./kieranpotts/rates/default/AGENTS.md)** \
-  Freelance/contract rates and other calculations.
+  Reusable Git hook configs for the `pre-commit` framework.
 
 - **[`kieranpotts/resume`](./kieranpotts/resume/default/AGENTS.md)** \
   Source content and build scripts for CV, compiled from LaTeX.

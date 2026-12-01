@@ -126,10 +126,6 @@
       "path": "kieranpotts/pre-commit-hooks/default"
     },
     {
-      "name": "🚫 kieranpotts/rates",
-      "path": "kieranpotts/rates/default"
-    },
-    {
       "name": "🚀 kieranpotts/résumé",
       "path": "kieranpotts/resume/default"
     },

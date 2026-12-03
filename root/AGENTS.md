@@ -25,9 +25,6 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/actions`**](./kieranpotts/actions/default/AGENTS.md) —
   Custom reusable workflows for GitHub Actions.
 
-- [**`kieranpotts/applyto`**](./kieranpotts/applyto/default/AGENTS.md) —
-  Cover letter generation and related job application tools.
-
 - [**`kieranpotts/asciibook`**](./kieranpotts/asciibook/default/AGENTS.md) —
   Toolchain for authoring technical books from AsciiDoc source.
 
@@ -85,6 +82,9 @@ the `AGENTS.md` files that are specific to those projects.
 
 - [**`kieranpotts/interviews`**](./kieranpotts/interviews/default/AGENTS.md) —
   Behavioral interview Q&A prep for software roles.
+
+- [**`kieranpotts/jobs`**](./kieranpotts/jobs/default/AGENTS.md) —
+  Cover letter generation and related job application tools.
 
 - [**`kieranpotts/kieranpotts`**](./kieranpotts/kieranpotts/default/AGENTS.md) —
   GitHub profile page.

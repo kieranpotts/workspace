@@ -14,10 +14,6 @@
       "path": "kieranpotts/actions/default"
     },
     {
-      "name": "🚫 kieranpotts/applyto",
-      "path": "kieranpotts/applyto/default"
-    },
-    {
       "name": "⚒️ kieranpotts/asciibook",
       "path": "kieranpotts/asciibook/default"
     },
@@ -92,6 +88,10 @@
     {
       "name": "🚫 kieranpotts/interviews",
       "path": "kieranpotts/interviews/default"
+    },
+    {
+      "name": "🚫 kieranpotts/jobs",
+      "path": "kieranpotts/jobs/default"
     },
     {
       "name": "🚀 kieranpotts/kieranpotts",

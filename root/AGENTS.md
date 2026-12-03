@@ -1,188 +1,187 @@
 # Personal workspace
 
+This file describes my personal development workspace as a whole. It's a tree
+of independent Git repositories checked out as siblings under
+`~/dev/github/personal/<owner>/<repo>/<worktree>`.
+
 > [!IMPORTANT]
 > The capitalized words REQUIRED, MUST, MUST NOT, RECOMMENDED, SHOULD,
 > SHOULD NOT, OPTIONAL, and MAY are to be interpreted as described in
 > [IETF RFC 2119](https://www.ietf.org/rfc/rfc2119.txt).
 
-This file describes my personal development workspace as a whole. It's a tree
-of independent Git repositories checked out as siblings under
-`~/dev/github/personalersonal/<owner>/<name>/<worktree>`.
-
-This file is symlinked at the root of that tree, at
-`~/dev/github/personal/AGENTS.md`. It describes the workspace as a whole.
-
 ## Workspace projects
 
 Below is the list of all the projects in this workspace. When working within
 the scope of one or more projects, you SHOULD follow the links below to read
-the `AGENTS.md` files that are specific to those projects. (Not all projects
-have an `AGENTS.md` file.)
+the `AGENTS.md` files that are specific to those projects.
 
-- **[`kieranpotts/.github`](./kieranpotts/.github/default/AGENTS.md)** \
-  Workspace-wide default GitHub community health files and workflows.
+> [!NOTE]
+> Not all projects have an `AGENTS.md` file.
 
-- **[`kieranpotts/actions`](./kieranpotts/actions/default/AGENTS.md)** \
-  Custom reusable GitHub Actions for CI/CD pipelines.
+- [**`kieranpotts/.github`**](./kieranpotts/.github/default/AGENTS.md) —
+  GitHub issue and PR templates, and other "community health" files, shared
+  across all  repositories under the `kieranpotts` owner.
 
-- **[`kieranpotts/applyto`](./kieranpotts/applyto/default/AGENTS.md)** \
+- [**`kieranpotts/actions`**](./kieranpotts/actions/default/AGENTS.md) —
+  Custom reusable workflows for GitHub Actions.
+
+- [**`kieranpotts/applyto`**](./kieranpotts/applyto/default/AGENTS.md) —
   Cover letter generation and related job application tools.
 
-- **[`kieranpotts/asciibook`](./kieranpotts/asciibook/default/AGENTS.md)** \
+- [**`kieranpotts/asciibook`**](./kieranpotts/asciibook/default/AGENTS.md) —
   Toolchain for authoring technical books from AsciiDoc source.
 
-- **[`kieranpotts/audits`](./kieranpotts/audits/default/AGENTS.md)** \
-  Template for maintaining architecture and security audits under version control.
+- [**`kieranpotts/audits`**](./kieranpotts/audits/default/AGENTS.md) —
+  Template for maintaining security and architecture audits under version control.
 
-- **[`kieranpotts/avatar`](./kieranpotts/avatar/default/AGENTS.md)** \
+- [**`kieranpotts/avatar`**](./kieranpotts/avatar/default/AGENTS.md) —
   Source and distributable files for my online profile icon.
 
-- **[`kieranpotts/blueprints`](./kieranpotts/blueprints/default/AGENTS.md)** \
-  System design studies for fictional application software.
+- [**`kieranpotts/blueprints`**](./kieranpotts/blueprints/default/AGENTS.md) —
+  System designs for fictional application software.
 
-- **[`kieranpotts/bookmarks`](./kieranpotts/bookmarks/default/AGENTS.md)** \
-  Curated list of interesting destinations on the web.
+- [**`kieranpotts/bookmarks`**](./kieranpotts/bookmarks/default/AGENTS.md) —
+  Curated list of interesting destinations on the web. Published at
+  <https://kieranpotts.com/bookmarks>
 
-- **[`kieranpotts/books`](./kieranpotts/books/default/AGENTS.md)** \
+- [**`kieranpotts/books`**](./kieranpotts/books/default/AGENTS.md) —
   Reading list — books on computer science topics I want to read.
 
-- **[`kieranpotts/bootstrap`](./kieranpotts/bootstrap/default/AGENTS.md)** \
-  Provisioning scripts for my standard local dev environment.
+- [**`kieranpotts/bootstrap`**](./kieranpotts/bootstrap/default/AGENTS.md) —
+  Provisioning scripts for my local dev environment, and the devcontainer.
 
-- **[`kieranpotts/cheats`](./kieranpotts/cheats/default/AGENTS.md)** \
+- [**`kieranpotts/cheats`**](./kieranpotts/cheats/default/AGENTS.md) —
   Cheat sheets for various dev and ops tools.
 
-- **[`kieranpotts/design`](./kieranpotts/design/default/AGENTS.md)** \
+- [**`kieranpotts/design`**](./kieranpotts/design/default/AGENTS.md) —
   Template for maintaining a system's architectural artifacts via version control.
 
-- **[`kieranpotts/devtools`](./kieranpotts/devtools/default/AGENTS.md)** \
-  Dev tool configs, programming fonts, and Windows ports of Unix tools.
+- [**`kieranpotts/devtools`**](./kieranpotts/devtools/default/AGENTS.md) —
+  Devtool configs, programming fonts, and Windows ports of Unix tools.
 
-- **[`kieranpotts/dictionary`](./kieranpotts/dictionary/default/AGENTS.md)** \
+- [**`kieranpotts/dictionary`**](./kieranpotts/dictionary/default/AGENTS.md) —
   Custom spelling dictionaries for the Code Spell Checker VS Code extension.
 
-- **[`kieranpotts/docker-devcontainer`](./kieranpotts/docker-devcontainer/default/AGENTS.md)** \
-  Builds the Docker image for my personal projects' dev environment.
+- [**`kieranpotts/docker-devcontainer`**](./kieranpotts/docker-devcontainer/default/AGENTS.md) —
+  Builds the Docker image for my personal projects' devcontainer.
 
-- **[`kieranpotts/dotfiles`](./kieranpotts/dotfiles/default/AGENTS.md)** \
-  Personal Unix dotfiles.
+- [**`kieranpotts/dotfiles`**](./kieranpotts/dotfiles/default/AGENTS.md) —
+  My personal Unix dotfiles.
 
-- **[`kieranpotts/essays`](./kieranpotts/essays/default/AGENTS.md)** \
-  Source content for my blog.
+- [**`kieranpotts/essays`**](./kieranpotts/essays/default/AGENTS.md) —
+  Source content for my weblog, published at <https://kieranpotts.com/essays>.
 
-- **[`kieranpotts/garden`](./kieranpotts/garden/default/AGENTS.md)** \
-  Source content for my digital garden.
+- [**`kieranpotts/garden`**](./kieranpotts/garden/default/AGENTS.md) —
+  Source content for my digital garden. Published at <https://kieranpotts.com/garden>.
 
-- **[`kieranpotts/genie`](./kieranpotts/genie/default/AGENTS.md)** \
+- [**`kieranpotts/genie`**](./kieranpotts/genie/default/AGENTS.md) —
   Agent harness infrastructure for away-from-keyword, agentic loop workflows.
 
-- **[`kieranpotts/gh-runner`](./kieranpotts/gh-runner/default/AGENTS.md)** \
+- [**`kieranpotts/gh-runner`**](./kieranpotts/gh-runner/default/AGENTS.md) —
   Infrastructure for a local self-host GitHub Actions workflow runner.
 
-- **[`kieranpotts/gitex`](./kieranpotts/gitex/default/AGENTS.md)** \
+- [**`kieranpotts/gitex`**](./kieranpotts/gitex/default/AGENTS.md) —
   Git extensions suite – `git sync`, `git amend`, `git squash`, `git undo`, etc.
 
-- **[`kieranpotts/interviews`](./kieranpotts/interviews/default/AGENTS.md)** \
+- [**`kieranpotts/interviews`**](./kieranpotts/interviews/default/AGENTS.md) —
   Behavioral interview Q&A prep for software roles.
 
-- **[`kieranpotts/kieranpotts`](./kieranpotts/kieranpotts/default/AGENTS.md)** \
+- [**`kieranpotts/kieranpotts`**](./kieranpotts/kieranpotts/default/AGENTS.md) —
   GitHub profile page.
 
-- **[`kieranpotts/loop`](./kieranpotts/loop/default/AGENTS.md)** \
-  System for specifying and executing agentic loop workflows from YAML definitions.
+- [**`kieranpotts/loop`**](./kieranpotts/loop/default/AGENTS.md) —
+  System for specifying and executing agentic loop workflows from YAML
+  definitions. Archived — not currently being developed further.
 
-- **[`kieranpotts/papers`](./kieranpotts/papers/default/AGENTS.md)** \
-  Academic papers and research in software engineering / computer science.
+- [**`kieranpotts/papers`**](./kieranpotts/papers/default/AGENTS.md) —
+  Academic papers and research in software engineering and computer science.
 
-- **[`kieranpotts/pi`](./kieranpotts/pi/default/AGENTS.md)** \
-  AI agent harness infrastructure, built around the Pi coding agent.
+- [**`kieranpotts/pi`**](./kieranpotts/pi/default/AGENTS.md) —
+  AI agent harness infrastructure, built around the Pi coding agent framework.
 
-- **[`kieranpotts/plans`](./kieranpotts/plans/default/AGENTS.md)** \
+- [**`kieranpotts/plans`**](./kieranpotts/plans/default/AGENTS.md) —
   Template for planning implementation of changes via version control.
 
-- **[`kieranpotts/playbook`](./kieranpotts/playbook/default/AGENTS.md)** \
-  Software development methods and tools.
+- [**`kieranpotts/playbook`**](./kieranpotts/playbook/default/AGENTS.md) —
+  Software development methods and tools. Work-in-progress.
 
-- **[`kieranpotts/popos`](./kieranpotts/popos/default/AGENTS.md)** \
-  Pop!_OS configuration backup.
+- [**`kieranpotts/popos`**](./kieranpotts/popos/default/AGENTS.md) —
+  Pop OS configuration import/export.
 
-- **[`kieranpotts/pre-commit-hooks`](./kieranpotts/pre-commit-hooks/default/AGENTS.md)** \
+- [**`kieranpotts/pre-commit-hooks`**](./kieranpotts/pre-commit-hooks/default/AGENTS.md) —
   Reusable Git hook configs for the `pre-commit` framework.
 
-- **[`kieranpotts/resume`](./kieranpotts/resume/default/AGENTS.md)** \
+- [**`kieranpotts/resume`**](./kieranpotts/resume/default/AGENTS.md) —
   Source content and build scripts for CV, compiled from LaTeX.
 
-- **[`kieranpotts/risks`](./kieranpotts/risks/default/AGENTS.md)** \
-  Template for maintaining a risk register under version control. For threat modeling.
-
-- **[`kieranpotts/rfc`](./kieranpotts/rfc/default/AGENTS.md)** \
+- [**`kieranpotts/rfc`**](./kieranpotts/rfc/default/AGENTS.md) —
   Template for managing technical decisions via version control.
 
-- **[`kieranpotts/skills`](./kieranpotts/skills/default/AGENTS.md)** \
-  Reusable agent skills.
+- [**`kieranpotts/risks`**](./kieranpotts/risks/default/AGENTS.md) —
+  Template for maintaining a risk register under version control. Used for
+  threat modeling.
 
-- **[`kieranpotts/specs`](./kieranpotts/specs/default/AGENTS.md)** \
+- [**`kieranpotts/skills`**](./kieranpotts/skills/default/AGENTS.md) —
+  Reusable, single-purpose agent skills.
+
+- [**`kieranpotts/specs`**](./kieranpotts/specs/default/AGENTS.md) —
   Template for managing the lifecycle of software requirements via version control.
 
-- **[`kieranpotts/standards`](./kieranpotts/standards/default/AGENTS.md)** \
-  Coding/process standards.
+- [**`kieranpotts/standards`**](./kieranpotts/standards/default/AGENTS.md) —
+  My personal technical standards. Published at <https://kieranpotts.com/standards>.
 
-- **[`kieranpotts/study`](./kieranpotts/study/default/AGENTS.md)** \
+- [**`kieranpotts/study`**](./kieranpotts/study/default/AGENTS.md) —
   Certification pathways and learning materials.
 
-- **[`kieranpotts/template`](./kieranpotts/template/default/AGENTS.md)** \
+- [**`kieranpotts/template`**](./kieranpotts/template/default/AGENTS.md) —
   Generic template for new code repositories.
 
-- **[`kieranpotts/website`](./kieranpotts/website/default/AGENTS.md)** \
-  kieranpotts.com static site, built with Antora from AsciiDoc.
+- [**`kieranpotts/website`**](./kieranpotts/website/default/AGENTS.md) —
+  Build and deployment configs for <https://kieranpotts.com>. Built with Antora
+  from various AsciiDoc sources in this and other repositories in this workspace.
 
-- **[`kieranpotts/workspace`](./kieranpotts/workspace/default/AGENTS.md)** \
-  Root workspace repository.
+- [**`kieranpotts/workspace`**](./kieranpotts/workspace/default/AGENTS.md) —
+  Installation and other configuration for my personal development workspace.
 
 ## Project structure
 
-Every project lives at `~/dev/github/personal/<owner>/<name>/<worktree>`,
-using a bare-clone-plus-worktrees layout.
+Every project lives at `~/dev/github/personal/<owner>/<repo>/<worktree>`,
+using a bare-clone repository with adjacent worktrees.
 
-- `<owner>/<name>/.bare` \
-  Bare clone (Git internals only).
+- `<owner>/<repo>/.bare` — Bare clone. Git internals only.
 
-- `<owner>/<name>/.git` \
-  Pointer file (`gitdir: ./.bare`), so Git worktrees can be managed using the
-  `git worktree` command from the project root.
+- `<owner>/<repo>/.git` — Pointer file (`gitdir: ./.bare`). Putting this here
+  allows Git worktrees to be managed using the `git worktree` command from the
+  project root — you don't need to change into the `.bare` repository.
 
-- `<owner>/<name>/<worktree>` \
-  A working tree checked out at a specific branch. There's always a `default`
-  worktree, which is used to check out the branch that's configured as the
-  default in the upstream reference repository. Other worktrees MAY exist.
+- `<owner>/<repo>/<worktree>` — A working tree checked out at a specific
+  branch. A `default` worktree MUST exist, and it MUST have checked out the
+  branch that's configured as the default in the upstream reference repository.
+  Other worktrees MAY exist to allow parallel development across branches.
 
-You MAY create new worktrees, as siblings of `default`, using
-`git worktree add <owner>/<name>/<worktree> <branch>` from the project root.
-Indeed, this is preferable than creating worktrees at other arbitrary locations
-on the filesystem.
+You MAY create new worktrees, as siblings of `default`, using the command
+`git worktree add <owner>/<repo>/<worktree> <branch>` from the project root.
+This is preferable than creating worktrees at other arbitrary locations on the
+filesystem.
 
 ## Devcontainer
 
-All projects share one devcontainer, defined at
-`~/dev/github/personal/.devcontainer`. No project has a devcontainer of its own.
+All projects in this workspace share one devcontainer, defined at
+`~/dev/github/personal/.devcontainer`.
 
-- The container installs no project's dependencies. Before working on a
-  project, check that its dependencies are installed (eg. `./run/install`,
-  `make install`, or `npm ci`, as its own docs say), and ask the user to run
-  the install if they are not.
+The container does not install the dependencies of any particular project.
+To install dependencies in the running devcontainer, follow the instructions
+in the relevant repositories. Usually the command is `make install` or
+`./run/install`.
 
-- There is no Docker in the container, and it has no access to the host's
-  Docker daemon. The Docker scripts in asciibook, docker-devcontainer,
-  docker-latex, gh-runner, json-schema, and the-timeless-way cannot run here.
-  You MUST NOT try to work around this, eg. by installing Docker or reaching
-  the host's Docker socket. Where verifying a change needs one of those
-  scripts, hand that check to the user, to run on the host.
+There is no Docker in the container, which is intentional — it means if
+agents like you are running inside the devcontainer, they will have no access
+to the host's Docker daemon, so protecting the host system.
 
-- On every start, the container installs the skills from
-  `kieranpotts/skills/default` into `~/.claude/skills` and `~/.agents/skills`,
-  as symlinks into that repository's `build/` directory. To refresh them after
-  editing a skill, re-run `./run/install --claude --agents --symlinks` from
-  that repository — do not edit the installed skills in place.
+But some of the projects in this workspace depend on Docker. For those that do,
+their Docker commands MUST be run on the host, not in the devcontainer. If you
+need to run a Docker command but you are unable to, stop and prompt the user.
+Ask them to run the command themselves on the host.
 
 ## Rules
 
@@ -194,6 +193,6 @@ All projects share one devcontainer, defined at
   do so.
 
 - You MAY create worktrees and branches, but you MUST NOT commit, stage, or
-  push any changes you make except with explicit permission from the user.
-  Unless you are instructed otherwise, you should assume that the end state
-  for your work will be changes in dirty Git working trees.
+  push any changes you make, except if have permission from the user to do
+  so.  Unless you are instructed otherwise, you should assume that the end
+  state of your work will be dirty changes in the Git working trees.

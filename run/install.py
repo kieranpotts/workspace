@@ -40,7 +40,7 @@ ROOT_ASSETS_DIR = WORKSPACE / "root"
 
 # Base directory under which all repositories are cloned. Each repo's bare clone
 # lands at <REPOS_DIR>/<name>/.bare, with working trees as sibling directories.
-REPOS_DIR = Path.home() / "dev" / "personal"
+REPOS_DIR = Path.home() / "dev" / "github" / "personal"
 
 # Template for the AGENTS.md file written into each project's root directory.
 AGENTS_TEMPLATE = WORKSPACE / "run" / "AGENTS.template.md"

@@ -1,5 +1,7 @@
 # Workspace
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 This repository serves as the root for all my personal code repositories. It
 includes:
 

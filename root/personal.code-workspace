@@ -505,7 +505,8 @@
     */
 
     "claudeCode.preferredLocation": "panel",
-    "claudeCode.useCtrlEnterToSend": false,
+    "claudeCode.useCtrlEnterToSend": true,
+    "claudeCode.hideOnboarding": true,
 
     /*
     Code Spell Checker

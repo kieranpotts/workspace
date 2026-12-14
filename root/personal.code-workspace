@@ -183,6 +183,9 @@
       /* Code Spell Checker — Spelling checker for all source code. */
       "streetsidesoftware.code-spell-checker",
 
+      /* Codex — OpenAI's coding agent. */
+      "openai.chatgpt",
+
       /* Container Tools — Microsoft's extension to create, manage, and debug containerized applications.*/
       "ms-azuretools.vscode-containers",
 

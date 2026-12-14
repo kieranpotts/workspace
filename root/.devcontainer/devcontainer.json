@@ -137,6 +137,7 @@
         // General-purpose extensions.
         "anthropic.claude-code",
         "streetsidesoftware.code-spell-checker",
+        "openai.chatgpt",
         "dakara.dakara-foldplus",
         "editorconfig.editorconfig",
         "guodongsun.vscode-git-cruise",

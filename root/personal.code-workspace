@@ -508,7 +508,7 @@
     */
 
     "claudeCode.preferredLocation": "panel",
-    "claudeCode.useCtrlEnterToSend": true,
+    "claudeCode.useCtrlEnterToSend": false,
     "claudeCode.hideOnboarding": true,
 
     /*

@@ -569,6 +569,14 @@
     ],
 
     /*
+    ChatGPT / Codex 
+    https://marketplace.visualstudio.com/items?itemName=openai.chatgpt
+    */
+
+    /* Disable the "fix with Codex" code lens above TODO: comments. */
+    "chatgpt.commentCodeLensEnabled": false,
+
+    /*
     ESLint
     https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
     */

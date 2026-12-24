@@ -72,5 +72,5 @@ In addition, the VS Code workspace file, devcontainer config, and workspace-leve
 The following technical standards (TS) govern this project. Fetch and ingest
 the relevant standards as-and-when required for the task at hand.
 
-- [**TS-35: Python**](https://kieranpotts.com/standards/035)
-- [**TS-58: Docker**](https://kieranpotts.com/standards/058)
+- [**TS-35: Python**](https://kieranpotts.com/standards/035/AGENTS.md)
+- [**TS-58: Docker**](https://kieranpotts.com/standards/058/AGENTS.md)

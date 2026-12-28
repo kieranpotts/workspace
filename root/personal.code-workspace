@@ -6,163 +6,171 @@
       "path": "."
     },
     {
-      "name": "🚀 kieranpotts/.github",
+      "name": "🚀 kieranpotts/.github/default",
       "path": "kieranpotts/.github/default"
     },
     {
-      "name": "🚀 kieranpotts/actions",
+      "name": "🚀 kieranpotts/actions/default",
       "path": "kieranpotts/actions/default"
     },
     {
-      "name": "⚒️ kieranpotts/asciibook",
+      "name": "⚒️ kieranpotts/asciibook/default",
       "path": "kieranpotts/asciibook/default"
     },
     {
-      "name": "⚒️ kieranpotts/audits",
+      "name": "⚒️ kieranpotts/audits/default",
       "path": "kieranpotts/audits/default"
     },
     {
-      "name": "⚒️ kieranpotts/avatar",
+      "name": "⚒️ kieranpotts/avatar/default",
       "path": "kieranpotts/avatar/default"
     },
     {
-      "name": "🚫 kieranpotts/blueprints",
+      "name": "🚫 kieranpotts/blueprints/default",
       "path": "kieranpotts/blueprints/default"
     },
     {
-      "name": "🚀 kieranpotts/bookmarks",
+      "name": "🚀 kieranpotts/bookmarks/default",
       "path": "kieranpotts/bookmarks/default"
     },
     {
-      "name": "🚫 kieranpotts/books",
+      "name": "🚫 kieranpotts/books/default",
       "path": "kieranpotts/books/default"
     },
     {
-      "name": "🚀 kieranpotts/bootstrap",
+      "name": "🚀 kieranpotts/bootstrap/default",
       "path": "kieranpotts/bootstrap/default"
     },
     {
-      "name": "🚀 kieranpotts/cheats",
+      "name": "🚀 kieranpotts/cheats/default",
       "path": "kieranpotts/cheats/default"
     },
     {
-      "name": "⚒️ kieranpotts/design",
+      "name": "⚒️ kieranpotts/design/default",
       "path": "kieranpotts/design/default"
     },
     {
-      "name": "🚀 kieranpotts/devtools",
+      "name": "🚀 kieranpotts/devtools/default",
       "path": "kieranpotts/devtools/default"
     },
     {
-      "name": "🚀 kieranpotts/dictionary",
+      "name": "🚀 kieranpotts/dictionary/default",
       "path": "kieranpotts/dictionary/default"
     },
     {
-      "name": "🚀 kieranpotts/docker-devcontainer",
+      "name": "🚀 kieranpotts/docker-devcontainer/default",
       "path": "kieranpotts/docker-devcontainer/default"
     },
     {
-      "name": "🚀 kieranpotts/dotfiles",
+      "name": "🚀 kieranpotts/dotfiles/default",
       "path": "kieranpotts/dotfiles/default"
     },
     {
-      "name": "🚀 kieranpotts/essays",
+      "name": "🚀 kieranpotts/essays/default",
       "path": "kieranpotts/essays/default"
     },
     {
-      "name": "🚀 kieranpotts/garden",
+      "name": "🚀 kieranpotts/garden/default",
       "path": "kieranpotts/garden/default"
     },
     {
-      "name": "🚀 kieranpotts/genie",
+      "name": "🚀 kieranpotts/genie/default",
       "path": "kieranpotts/genie/default"
     },
     {
-      "name": "🚫 kieranpotts/gh-runner",
+      "name": "🚫 kieranpotts/gh-runner/default",
       "path": "kieranpotts/gh-runner/default"
     },
     {
-      "name": "🚧 kieranpotts/gitex",
+      "name": "🚧 kieranpotts/gitex/default",
       "path": "kieranpotts/gitex/default"
     },
     {
-      "name": "🚫 kieranpotts/interviews",
+      "name": "🚫 kieranpotts/interviews/default",
       "path": "kieranpotts/interviews/default"
     },
     {
-      "name": "🚫 kieranpotts/jobs",
+      "name": "🚫 kieranpotts/jobs/default",
       "path": "kieranpotts/jobs/default"
     },
     {
-      "name": "🚀 kieranpotts/kieranpotts",
+      "name": "🚀 kieranpotts/kieranpotts/default",
       "path": "kieranpotts/kieranpotts/default"
     },
     {
-      "name": "🔒 kieranpotts/loop",
+      "name": "🔒 kieranpotts/loop/default",
       "path": "kieranpotts/loop/default"
     },
     {
-      "name": "🚫 kieranpotts/papers",
+      "name": "🚫 kieranpotts/papers/default",
       "path": "kieranpotts/papers/default"
     },
     {
-      "name": "🚀 kieranpotts/pi",
+      "name": "🚀 kieranpotts/pi/default",
       "path": "kieranpotts/pi/default"
     },
     {
-      "name": "⚒️ kieranpotts/plans",
+      "name": "⚒️ kieranpotts/plans/default",
       "path": "kieranpotts/plans/default"
     },
     {
-      "name": "🚫 kieranpotts/playbook",
+      "name": "🚫 kieranpotts/playbook/default",
       "path": "kieranpotts/playbook/default"
     },
     {
-      "name": "⚒️ kieranpotts/popos",
+      "name": "⚒️ kieranpotts/popos/default",
       "path": "kieranpotts/popos/default"
     },
     {
-      "name": "🚀 kieranpotts/pre-commit-hooks",
+      "name": "🚀 kieranpotts/pre-commit-hooks/default",
       "path": "kieranpotts/pre-commit-hooks/default"
     },
     {
-      "name": "🚀 kieranpotts/résumé",
+      "name": "🚀 kieranpotts/résumé/default",
       "path": "kieranpotts/resume/default"
     },
     {
-      "name": "⚒️ kieranpotts/rfc",
+      "name": "🚀 kieranpotts/résumé/v1",
+      "path": "kieranpotts/resume/v1"
+    },
+    {
+      "name": "⚒️ kieranpotts/rfc/default",
       "path": "kieranpotts/rfc/default"
     },
     {
-      "name": "⚒️ kieranpotts/risks",
+      "name": "⚒️ kieranpotts/risks/default",
       "path": "kieranpotts/risks/default"
     },
     {
-      "name": "🚀 kieranpotts/skills",
+      "name": "🚀 kieranpotts/skills/default",
       "path": "kieranpotts/skills/default"
     },
     {
-      "name": "⚒️ kieranpotts/specs",
+      "name": "🚀 kieranpotts/skills/release",
+      "path": "kieranpotts/skills/release"
+    },
+    {
+      "name": "⚒️ kieranpotts/specs/default",
       "path": "kieranpotts/specs/default"
     },
     {
-      "name": "🚀 kieranpotts/standards",
+      "name": "🚀 kieranpotts/standards/default",
       "path": "kieranpotts/standards/default"
     },
     {
-      "name": "🚫 kieranpotts/study",
+      "name": "🚫 kieranpotts/study/default",
       "path": "kieranpotts/study/default"
     },
     {
-      "name": "🚀 kieranpotts/template",
+      "name": "🚀 kieranpotts/template/default",
       "path": "kieranpotts/template/default"
     },
     {
-      "name": "🚀 kieranpotts/website",
+      "name": "🚀 kieranpotts/website/default",
       "path": "kieranpotts/website/default"
     },
     {
-      "name": "🚀 kieranpotts/workspace",
+      "name": "🚀 kieranpotts/workspace/default",
       "path": "kieranpotts/workspace/default"
     }
   ],
@@ -569,7 +577,7 @@
     ],
 
     /*
-    ChatGPT / Codex 
+    ChatGPT / Codex
     https://marketplace.visualstudio.com/items?itemName=openai.chatgpt
     */
 

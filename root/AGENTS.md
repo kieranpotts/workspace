@@ -159,6 +159,8 @@ using a bare-clone repository with adjacent worktrees.
   branch that's configured as the default in the upstream reference repository.
   Other worktrees MAY exist to allow parallel development across branches.
 
+You SHOULD work in the "default" worktree, unless explicitly told otherwise.
+
 You MAY create new worktrees, as siblings of `default`, using the command
 `git worktree add <owner>/<repo>/<worktree> <branch>` from the project root.
 This is preferable than creating worktrees at other arbitrary locations on the

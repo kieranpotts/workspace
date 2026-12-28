@@ -67,6 +67,9 @@ In addition, the VS Code workspace file, devcontainer config, and workspace-leve
 - MUST NOT hand-edit a generated project-root `AGENTS.md`. The template is
   the source-of-truth for its content.
 
+- Agents SHOULD use `tmp/` at the repository root as their scratchpad. Create
+  the directory as needed. Git ignores its contents.
+
 ## References
 
 The following technical standards (TS) govern this project. Fetch and ingest

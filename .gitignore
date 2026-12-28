@@ -10,7 +10,5 @@
 # software stacks here: https://github.com/github/gitignore
 #
 
-.venv/
-__pycache__
-
-repos/
+# Temporary files.
+tmp/*

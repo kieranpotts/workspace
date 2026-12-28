@@ -190,6 +190,7 @@ repos:
     url: git@github.com:kieranpotts/skills.git
     worktrees:
       default: latest/dev
+      release: latest/release
 
   - name: kieranpotts/specs
     url: git@github.com:kieranpotts/specs.git

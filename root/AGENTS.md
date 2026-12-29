@@ -28,8 +28,8 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/asciibook`**](./kieranpotts/asciibook/default/AGENTS.md) —
   Toolchain for authoring technical books from AsciiDoc source.
 
-- [**`kieranpotts/audits`**](./kieranpotts/audits/default/AGENTS.md) —
-  Template for maintaining security and architecture audits under version control.
+- [**`kieranpotts/audits`**](./kieranpotts/audits/default/AGENTS.md) — Template
+  for maintaining security and architecture audits under version control.
 
 - [**`kieranpotts/avatar`**](./kieranpotts/avatar/default/AGENTS.md) —
   Source and distributable files for my online profile icon.
@@ -50,8 +50,8 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/cheats`**](./kieranpotts/cheats/default/AGENTS.md) —
   Cheat sheets for various dev and ops tools.
 
-- [**`kieranpotts/design`**](./kieranpotts/design/default/AGENTS.md) —
-  Template for maintaining a system's architectural artifacts via version control.
+- [**`kieranpotts/design`**](./kieranpotts/design/default/AGENTS.md) — Template
+  for maintaining a system's architectural artifacts via version control.
 
 - [**`kieranpotts/devtools`**](./kieranpotts/devtools/default/AGENTS.md) —
   Devtool configs, programming fonts, and Windows ports of Unix tools.
@@ -59,8 +59,8 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/dictionary`**](./kieranpotts/dictionary/default/AGENTS.md) —
   Custom spelling dictionaries for the Code Spell Checker VS Code extension.
 
-- [**`kieranpotts/docker-devcontainer`**](./kieranpotts/docker-devcontainer/default/AGENTS.md) —
-  Builds the Docker image for my personal projects' devcontainer.
+- [**`kieranpotts/docker-devcontainer`**](./kieranpotts/docker-devcontainer/default/AGENTS.md)
+  — Builds the Docker image for my personal projects' devcontainer.
 
 - [**`kieranpotts/dotfiles`**](./kieranpotts/dotfiles/default/AGENTS.md) —
   My personal Unix dotfiles.
@@ -68,8 +68,8 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/essays`**](./kieranpotts/essays/default/AGENTS.md) —
   Source content for my weblog, published at <https://kieranpotts.com/essays>.
 
-- [**`kieranpotts/garden`**](./kieranpotts/garden/default/AGENTS.md) —
-  Source content for my digital garden. Published at <https://kieranpotts.com/garden>.
+- [**`kieranpotts/garden`**](./kieranpotts/garden/default/AGENTS.md) — Source
+  content for my digital garden. Published at <https://kieranpotts.com/garden>.
 
 - [**`kieranpotts/genie`**](./kieranpotts/genie/default/AGENTS.md) —
   Agent harness infrastructure for away-from-keyword, agentic loop workflows.
@@ -108,8 +108,8 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/popos`**](./kieranpotts/popos/default/AGENTS.md) —
   Pop OS configuration import/export.
 
-- [**`kieranpotts/pre-commit-hooks`**](./kieranpotts/pre-commit-hooks/default/AGENTS.md) —
-  Reusable Git hook configs for the `pre-commit` framework.
+- [**`kieranpotts/pre-commit-hooks`**](./kieranpotts/pre-commit-hooks/default/AGENTS.md)
+  — Reusable Git hook configs for the `pre-commit` framework.
 
 - [**`kieranpotts/resume`**](./kieranpotts/resume/default/AGENTS.md) —
   Source content and build scripts for CV, compiled from LaTeX.
@@ -124,11 +124,12 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/skills`**](./kieranpotts/skills/default/AGENTS.md) —
   Reusable, single-purpose agent skills.
 
-- [**`kieranpotts/specs`**](./kieranpotts/specs/default/AGENTS.md) —
-  Template for managing the lifecycle of software requirements via version control.
+- [**`kieranpotts/specs`**](./kieranpotts/specs/default/AGENTS.md) — Template
+  for managing the lifecycle of software requirements via version control.
 
-- [**`kieranpotts/standards`**](./kieranpotts/standards/default/AGENTS.md) —
-  My personal technical standards. Published at <https://kieranpotts.com/standards>.
+- [**`kieranpotts/standards`**](./kieranpotts/standards/default/AGENTS.md) — My
+  personal technical standards. Published at
+  <https://kieranpotts.com/standards>.
 
 - [**`kieranpotts/study`**](./kieranpotts/study/default/AGENTS.md) —
   Certification pathways and learning materials.
@@ -136,9 +137,9 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/template`**](./kieranpotts/template/default/AGENTS.md) —
   Generic template for new code repositories.
 
-- [**`kieranpotts/website`**](./kieranpotts/website/default/AGENTS.md) —
-  Build and deployment configs for <https://kieranpotts.com>. Built with Antora
-  from various AsciiDoc sources in this and other repositories in this workspace.
+- [**`kieranpotts/website`**](./kieranpotts/website/default/AGENTS.md) — Build
+  and deployment configs for <https://kieranpotts.com>. Built with Antora from
+  various AsciiDoc sources in this and other repositories in this workspace.
 
 - [**`kieranpotts/workspace`**](./kieranpotts/workspace/default/AGENTS.md) —
   Installation and other configuration for my personal development workspace.

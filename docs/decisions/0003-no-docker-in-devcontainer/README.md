@@ -35,7 +35,8 @@ The options are:
   host.
 
 - Give the devcontainer no Docker at all. Repositories that depend on a Docker
-  daemon will be required to run their scripts on the host, not in the container.
+  daemon will be required to run their scripts on the host, not in the
+  container.
 
 The host runs Pop!_OS 24.04 (Ubuntu noble), on kernel 7.2.6, with Docker Engine
 29.9.2.
@@ -66,14 +67,14 @@ on those repositories. The cost is small in practice.
 
 ## Alternatives
 
-[**Sysbox**](https://github.com/nestybox/sysbox)  is a container runtime
+[**Sysbox**](https://github.com/nestybox/sysbox) is a container runtime
 (`sysbox-runc`) installed on the host beside Docker Engine. A container started
-with `--runtime=sysbox-runc` can run its own Docker daemon without `--privileged`.
-It does this by putting the container in a Linux user namespace, so its root
-maps to an unprivileged user on the host. This would have the happy side-effect
-of hardening the container itself, because the base image gives the `code` user
-passwordless `sudo`. However, some issues reported on GitHub suggest that
-Sysbox is unstable and increases risk on the host itself.
+with `--runtime=sysbox-runc` can run its own Docker daemon without
+`--privileged`. It does this by putting the container in a Linux user namespace,
+so its root maps to an unprivileged user on the host. This would have the happy
+side-effect of hardening the container itself, because the base image gives the
+`code` user passwordless `sudo`. However, some issues reported on GitHub suggest
+that Sysbox is unstable and increases risk on the host itself.
 
 **Mount the host's Docker socket** (the `docker-outside-of-docker` feature).
 Access to the socket is root on the host.
@@ -82,7 +83,8 @@ Access to the socket is root on the host.
 It needs `--privileged`, which is root on the host.
 
 **A filtering proxy in front of the host's socket.** It cannot reliably stop
-`docker run -v /:/host` and the like, so in practice it is still root on the host.
+`docker run -v /:/host` and the like, so in practice it is still root on the
+host.
 
 **Rootless Docker on the host, with its socket mounted in.** This is not root,
 but the daemon runs as the host user. Through it, an agent could mount the whole

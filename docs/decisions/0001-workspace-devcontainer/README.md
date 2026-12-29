@@ -13,9 +13,9 @@ ACCEPTED
 
 Every repository in the workspace had a devcontainer of its own. Although they
 share the same base image, that's ~40 devcontainer configurations to maintain
-separately. The devcontainer configs mostly differed in their `postCreateCommand`
-extensions, but had started to drift in other ways, increasing maintenance
-cost.
+separately. The devcontainer configs mostly differed in their
+`postCreateCommand` extensions, but had started to drift in other ways,
+increasing maintenance cost.
 
 There are many cross-repository dependencies between my personal projects. The
 container-per-repository model does not suit cross-repository work. As coding
@@ -58,9 +58,9 @@ On every start, `postStartCommand` runs `post-start.sh`, which does two things.
 `.pre-commit-config.yaml` file at its root. Git hooks are written to each bare
 clone's `hooks/` directory, so every worktree under a repository is covered by
 the same pre-commit hooks. (2) If the code editor has not forwarded the host's
-GnuPG agent, the script instead points the container's `gpg` at the host's agent.
-VS Code forwards the agent; Zed does not. This allows commit messages, generated
-from either VS Code or Zed, to be signed.
+GnuPG agent, the script instead points the container's `gpg` at the host's
+agent. VS Code forwards the agent; Zed does not. This allows commit messages,
+generated from either VS Code or Zed, to be signed.
 
 However, the container will not install any repository's other dependencies or
 toolchains. Each repository's own install, eg. `./run/install` or `npm ci`, is
@@ -114,10 +114,10 @@ into the repository itself, such as `node_modules`, survive rebuilds. If
 reinstalling gets tiresome, a named volume mounted at
 `/home/code/.local/share/mise` would keep the toolchains.
 
-GnuPG forwarding works on Linux hosts only. It depends on `$XDG_RUNTIME_DIR/gnupg`
-and on `gpgconf` being installed on the host. On other hosts, `initializeCommand`
-fails and the container will not start, unless the GnuPG parts of
-`initializeCommand` and the two GnuPG mounts are removed.
+GnuPG forwarding works on Linux hosts only. It depends on
+`$XDG_RUNTIME_DIR/gnupg` and on `gpgconf` being installed on the host. On other
+hosts, `initializeCommand` fails and the container will not start, unless the
+GnuPG parts of `initializeCommand` and the two GnuPG mounts are removed.
 
 ## Alternatives
 

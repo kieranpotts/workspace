@@ -19,21 +19,22 @@ links between each bare clone and its worktrees resolve inside the container.
 
 Install and run Docker on the host first.
 
-- **VS Code.** Install the Dev Containers extension from the VS Code Marketplace.
-  Open `~/dev/github/personal/personal.code-workspace`, then click
+- **VS Code.** Install the Dev Containers extension from the VS Code
+  Marketplace. Open `~/dev/github/personal/personal.code-workspace`, then click
   **Reopen in Container** when prompted, or select
   **Dev Containers: Reopen in Container** from the command palette
-  (`Ctrl+Shift+P`). The VS Code extensions the workspace needs are installed
-  in the container automatically.
+  (`Ctrl+Shift+P`). The VS Code extensions the workspace needs are installed in
+  the container automatically.
 
 - **Zed.** Open `~/dev/github/personal`, then open it in the dev container. Zed
-  picks up the workspace's project settings from  `~/dev/github/personal/.zed/settings.json`.
-  Zed extensions are not installed automatically from the devcontainer config:
-  declare them under `auto_install_extensions` in your Zed user settings.
+  picks up the workspace's project settings from
+  `~/dev/github/personal/.zed/settings.json`. Zed extensions are not installed
+  automatically from the devcontainer config: declare them under
+  `auto_install_extensions` in your Zed user settings.
 
 Opening a single repository's folder does not offer a container. Open the
-workspace root instead, or attach to the running container (`personal-workspace`)
-and open the folder from there.
+workspace root instead, or attach to the running container
+(`personal-workspace`) and open the folder from there.
 
 Use the **rebuild** options to bump the underlying image to the latest release.
 
@@ -140,9 +141,10 @@ repos:
 This creates two working trees: `~/dev/github/personal/my-project/default`
 (branch `v2/dev`) and `~/dev/github/personal/my-project/v1` (branch `v1/dev`).
 
-To add a repository, add an entry to `repos.yaml` and run `python3 run/install.py`.
-To remove a repository, delete its entry from `repos.yaml` and remove its
-project directory (which holds the bare clone and all worktrees):
+To add a repository, add an entry to `repos.yaml` and run
+`python3 run/install.py`. To remove a repository, delete its entry from
+`repos.yaml` and remove its project directory (which holds the bare clone and
+all worktrees):
 
 ```sh
 rm -rf ~/dev/github/personal/<name>
@@ -183,5 +185,6 @@ them yourself.
 Repositories are labeled in the VS Code workspace with emoji markers to
 indicate their status:
 
-- 🚫 **Restricted**: Private or sensitive repositories with limited access or sharing restrictions.
+- 🚫 **Restricted**: Private or sensitive repositories with limited access or
+  sharing restrictions.
 - 📝 **Work-in-progress**: Actively being worked on!

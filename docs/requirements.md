@@ -25,10 +25,10 @@ This installs all hook types declared in `.pre-commit-config.yaml`
 (`pre-commit`, `commit-msg`).
 
 Edit `./.pre-commit-config.yaml` to configure the pre-commit validation checks
-you want for your project. See the [pre-commit documentation](https://pre-commit.com)
-for details.
-
+you want for your project. See the
+[pre-commit documentation](https://pre-commit.com) for details.
 
 > [!TIP]
-> Clone and run the environment [bootstrapping script](https://github.com/kieranpotts/bootstrap)
-> first. This will install Git LFS and other dependencies.
+> Clone and run the environment
+> [bootstrapping script](https://github.com/kieranpotts/bootstrap) first. This
+> will install Git LFS and other dependencies.

@@ -18,8 +18,8 @@ Three repositories run their builds in Docker containers:
 `docker-outside-of-docker` feature, which mounts the host's Docker socket, so
 that it could.
 
-- **website** runs Node and Antora through a `Dockerfile` and `docker-compose.yml`,
-for its builds and its local preview servers.
+- **website** runs Node and Antora through a `Dockerfile` and
+  `docker-compose.yml`, for its builds and its local preview servers.
 
 - **resume** compiles the CV with `pdflatex` in the `kieranpotts/latex` image,
 through `run/start`, `docker exec`, and `run/stop`.
@@ -51,7 +51,8 @@ lost when it is rebuilt — see ADR 0001.
 The pins have to be kept to what the Docker images used to provide.
 
 For the website's preview servers to listen on ports 8080 and 8081 in the
-devcontainer, the devcontainer publishes those ports on the host --- see ADR 0001.
+devcontainer, the devcontainer publishes those ports on the host --- see ADR
+0001.
 
 ## Alternatives
 

@@ -123,7 +123,7 @@ repos:
   - name: kieranpotts/ideas
     url: git@github.com:kieranpotts/ideas.git
     worktrees:
-      default: latest/dev
+      default: latest/main
 
   - name: kieranpotts/interviews
     url: git@github.com:kieranpotts/interviews.git

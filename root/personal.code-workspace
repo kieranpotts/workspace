@@ -547,7 +547,7 @@
     "cSpell.customDictionaries": {
       "personalDictionary": {
         "name": "Personal Dictionary (en-US)",
-        "path": "${workspaceFolder:🚀 kieranpotts/dictionary}/src/en-US.txt",
+        "path": "${workspaceFolder:🚀 kieranpotts/dictionary/default}/src/en-US.txt",
         "scope": "workspace",
         "addWords": true
       }

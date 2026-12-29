@@ -80,6 +80,9 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/gitex`**](./kieranpotts/gitex/default/AGENTS.md) —
   Git extensions suite – `git sync`, `git amend`, `git squash`, `git undo`, etc.
 
+- [**`kieranpotts/ideas`**](./kieranpotts/ideas/default/AGENTS.md) —
+  Template for devising product ideas and preparing requirements documents.
+
 - [**`kieranpotts/interviews`**](./kieranpotts/interviews/default/AGENTS.md) —
   Behavioral interview Q&A prep for software roles.
 

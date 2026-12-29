@@ -120,6 +120,11 @@ repos:
     worktrees:
       default: latest/dev
 
+  - name: kieranpotts/ideas
+    url: git@github.com:kieranpotts/ideas.git
+    worktrees:
+      default: latest/dev
+
   - name: kieranpotts/interviews
     url: git@github.com:kieranpotts/interviews.git
     worktrees:

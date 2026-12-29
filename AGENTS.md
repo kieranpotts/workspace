@@ -1,8 +1,8 @@
 # Workspace
 
 This repository holds the tooling that clones and synchronizes every sibling
-project under `~/dev/github/personal/` using the "adjacent worktree" pattern.
-In addition, the VS Code workspace file, devcontainer config, and workspace-level
+project under `~/dev/github/personal/` using the "adjacent worktree" pattern. In
+addition, the VS Code workspace file, devcontainer config, and workspace-level
 `AGENTS.md` file get symlinked into the root of the workspace.
 
 > [!IMPORTANT]
@@ -47,6 +47,9 @@ In addition, the VS Code workspace file, devcontainer config, and workspace-leve
 - **`docker build -t personal-workspace root/.devcontainer`** — Verify the
   devcontainer image builds. MUST be run on the host — there is no Docker in the
   devcontainer.
+
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
 
 ## Rules
 

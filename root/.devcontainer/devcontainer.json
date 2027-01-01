@@ -79,13 +79,19 @@
   // even if expected Git configuration is missing on the host, the trade-off
   // being that empty files will be littered around the host's home directory.
 
-  "initializeCommand": "touch ~/.gitconfig ~/local.gitconfig ~/local.gitmessage ~/local.gitignore && mkdir -p -m 700 ~/.ssh ~/.gnupg && touch ~/.gnupg/pubring.kbx && gpgconf --launch gpg-agent",
+  "initializeCommand": "touch ~/.gitconfig ~/local.gitconfig ~/local.gitmessage ~/local.gitignore && mkdir -p -m 700 ~/.ssh ~/.gnupg && mkdir -p ~/.pi && touch ~/.gnupg/pubring.kbx && gpgconf --launch gpg-agent",
+
+  // `~/.pi` is mounted read-write, so that Pi's logins, settings, roles, and
+  // extensions are shared between host and container. This means agents in the
+  // container can read the host's model provider credentials, and can change
+  // extensions that Pi later runs on the host.
   "mounts": [
     "source=${localEnv:HOME}/.gitconfig,target=/home/code/.gitconfig,type=bind,readonly",
     "source=${localEnv:HOME}/local.gitconfig,target=/home/code/local.gitconfig,type=bind,readonly",
     "source=${localEnv:HOME}/local.gitmessage,target=/home/code/local.gitmessage,type=bind,readonly",
     "source=${localEnv:HOME}/local.gitignore,target=/home/code/local.gitignore,type=bind,readonly",
     "source=${localEnv:HOME}/.ssh,target=/home/code/.ssh,type=bind,readonly",
+    "source=${localEnv:HOME}/.pi,target=/home/code/.pi,type=bind",
     "source=${localEnv:XDG_RUNTIME_DIR}/gnupg,target=/run/host-gnupg,type=bind",
     "source=${localEnv:HOME}/.gnupg/pubring.kbx,target=/run/host-gnupg-pubring.kbx,type=bind,readonly"
   ],

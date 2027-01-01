@@ -78,6 +78,17 @@ works on Linux hosts, because it depends on `$XDG_RUNTIME_DIR/gnupg` and
 `initializeCommand` and the two GnuPG mounts from `devcontainer.json`, or the
 container will not start.
 
+### Pi
+
+The host's `~/.pi` directory is mounted read-write, so you sign in to a model
+provider once, on the host or in the container. Settings, roles, extensions,
+and sessions are shared too.
+
+Agents in the container can therefore read your provider credentials, and can
+change extensions that Pi later runs on the host.
+
+Rebuild the container to apply the mount.
+
 ### Docker
 
 There is no Docker in the container: no Docker CLI or daemon, and no access to

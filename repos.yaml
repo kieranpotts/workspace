@@ -120,6 +120,11 @@ repos:
     worktrees:
       default: latest/dev
 
+  - name: kieranpotts/harness
+    url: git@github.com:kieranpotts/harness.git
+    worktrees:
+      default: latest/dev
+
   - name: kieranpotts/ideas
     url: git@github.com:kieranpotts/ideas.git
     worktrees:
@@ -147,11 +152,6 @@ repos:
 
   - name: kieranpotts/papers
     url: git@github.com:kieranpotts/papers.git
-    worktrees:
-      default: latest/dev
-
-  - name: kieranpotts/pi
-    url: git@github.com:kieranpotts/pi.git
     worktrees:
       default: latest/dev
 

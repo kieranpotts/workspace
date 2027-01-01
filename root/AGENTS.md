@@ -80,6 +80,9 @@ the `AGENTS.md` files that are specific to those projects.
 - [**`kieranpotts/gitex`**](./kieranpotts/gitex/default/AGENTS.md) —
   Git extensions suite – `git sync`, `git amend`, `git squash`, `git undo`, etc.
 
+- [**`kieranpotts/harness`**](./kieranpotts/harness/default/AGENTS.md) —
+  AI agent harness infrastructure, built around the Pi coding agent framework.
+
 - [**`kieranpotts/ideas`**](./kieranpotts/ideas/default/AGENTS.md) —
   Template for devising product ideas and preparing requirements documents.
 
@@ -98,9 +101,6 @@ the `AGENTS.md` files that are specific to those projects.
 
 - [**`kieranpotts/papers`**](./kieranpotts/papers/default/AGENTS.md) —
   Academic papers and research in software engineering and computer science.
-
-- [**`kieranpotts/pi`**](./kieranpotts/pi/default/AGENTS.md) —
-  AI agent harness infrastructure, built around the Pi coding agent framework.
 
 - [**`kieranpotts/plans`**](./kieranpotts/plans/default/AGENTS.md) —
   Template for planning implementation of changes via version control.
